@@ -5,7 +5,7 @@
 <p align="center">
   <a href="SKILL.md"><img src="https://img.shields.io/badge/Skill-aria--animator-3B5CCC?style=flat-square" alt="Skill: aria-animator"></a>
   <a href="https://github.com/Ali-Aria/aria-animator/stargazers"><img src="https://img.shields.io/github/stars/Ali-Aria/aria-animator?style=flat-square&amp;label=Stars&amp;color=E58B2A" alt="GitHub Stars"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2E9B57?style=flat-square" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-B42318?style=flat-square" alt="License: MITNC-1.0"></a>
   <a href="references/shared-dependencies.md"><img src="https://img.shields.io/badge/React-2D-149ECA?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React: 2D"></a>
   <a href="references/shared-dependencies.md"><img src="https://img.shields.io/badge/Video-Remotion-5B5BD6?style=flat-square" alt="Video: Remotion"></a>
 </p>
@@ -180,4 +180,6 @@ AI 会按 Skill 的默认流程写口播、使用已配置的配音和字体，�
 
 阿梨动画机增加了首次使用引导、独立共享配置、豆包语音合成 2.0 接入、霞鹜文楷加载和内置中文口播写作。制作规则包含口播与画面的信息分工、统一字重与轮廓线宽，以及口播、预览两次确认和检查记录。
 
-原项目采用 [MIT 许可证](LICENSE)。镜头库来源见 [SOURCES.md](assets/shot-library/SOURCES.md)。霞鹜文楷使用 SIL Open Font License（OFL）1.1，下载和复制字体时一并保留许可证。随附 Three.js 源码保留其 MIT 许可证。
+Ali-Aria 的原创内容和修改部分采用 [MIT + NO CLAUDE 许可（MITNC-1.0）](LICENSE)。
+
+原项目及镜头库保留 [MIT 许可](assets/shot-library/LICENSE)，镜头库来源见 [SOURCES.md](assets/shot-library/SOURCES.md)。随附的 Three.js 源码保留[原 MIT 许可](assets/three-shader-starter/src/vendor/THREE-LICENSE.txt)。霞鹜文楷采用 SIL Open Font License（OFL）1.1，下载和复制字体时请一并保留许可证。
