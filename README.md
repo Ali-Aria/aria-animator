@@ -10,7 +10,34 @@
   <a href="references/shared-dependencies.md"><img src="https://img.shields.io/badge/Video-Remotion-5B5BD6?style=flat-square" alt="Video: Remotion"></a>
 </p>
 
-阿梨动画机（Aria Animator，Skill 标识 `aria-animator`）是一个动画讲解制作 Skill。它把主题、资料或定稿制作成可编辑的视频，涵盖口播写作、配音、画面编排、音效和导出。
+## 选择安装版本
+
+| 版本 | 适用场景 | 安装入口 |
+| --- | --- | --- |
+| **经典版** · `main` | 继续修改旧片，沿用霞鹜文楷和 59 个经典镜头 | [安装经典版](#安装与首次配置) · [下载 ZIP](https://github.com/Ali-Aria/aria-animator/archive/refs/heads/main.zip) |
+| **2.0** · `v2` | 先看风格帧再制作，使用思源黑体、124 张镜头卡、150 种样式和可选的免浏览器导出 | [安装 2.0](https://github.com/Ali-Aria/aria-animator/tree/v2#首次使用) · [下载 ZIP](https://github.com/Ali-Aria/aria-animator/archive/refs/heads/v2.zip) |
+
+**两个版本可以同时安装，都使用豆包语音合成 2.0。** 将下面任意一条指令复制给支持 Skill 和本地命令的 AI 助手。
+
+**安装经典版**
+
+```text
+请从 https://github.com/Ali-Aria/aria-animator 的 main 分支安装经典版到 aria-animator 目录，按该分支的 AGENTS.md 完成首次配置引导，保留已安装的 2.0。
+```
+
+**安装 2.0**
+
+```text
+请从 https://github.com/Ali-Aria/aria-animator 的 v2 分支安装 2.0 到 aria-animator-v2 目录，按该分支的 AGENTS.md 完成首次配置引导，保留已安装的经典版。
+```
+
+手动安装时，把解压后包含 `SKILL.md` 的文件夹分别命名为 `aria-animator` 和 `aria-animator-v2`，放进助手的 skills 目录。已安装的版本直接保留。使用时指定 `$aria-animator` 或 `$aria-animator-v2` 即可。
+
+2.0 默认复用经典版的保存位置。选择同一保存目录时，两版共用豆包配置和发音词典。需要分开管理时，可为 2.0 另选目录。
+
+## 经典版说明
+
+下文介绍 `main` 分支的经典版。使用新版请查看 [2.0 制作流程与配置](https://github.com/Ali-Aria/aria-animator/tree/v2)。
 
 默认使用 React 与 Remotion 制作极简 2D 动画，画布采用所选配色预设的纸色，字体为霞鹜文楷。相关段落共用画布，主体跨段接续，镜头随内容移动。完整制作规则见 [SKILL.md](SKILL.md)。
 
