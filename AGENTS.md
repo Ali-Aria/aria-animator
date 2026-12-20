@@ -1,6 +1,6 @@
 # AI Agent 使用指南
 
-本仓库发布“阿梨动画机”（Aria Animator），Skill 标识为 `aria-animator`。先按用户任务选择执行范围：
+本仓库发布“阿梨动画机”（Aria Animator），2.0 Skill 标识为 `aria-animator-v2`。先按用户任务选择执行范围：
 
 | 用户任务 | 执行范围 |
 | --- | --- |
@@ -14,18 +14,18 @@
 
 读取当前 AI 宿主的配置、已有 Skill 目录或官方安装说明，确定它实际支持的目录和作用范围。用户指定项目内安装时使用项目目录，否则优先使用宿主的用户级 Skill 目录。不要假定所有宿主都使用 `~/.codex/skills`。
 
-优先使用宿主提供的 Skill 安装工具。需要手动安装时，将完整仓库安装到该目录下的 `aria-animator` 文件夹，使 `SKILL.md` 位于此文件夹根部。若无法确定宿主或目录，只询问这项缺失信息。
+优先使用宿主提供的 Skill 安装工具。需要手动安装时，将完整仓库安装到该目录下的 `aria-animator-v2` 文件夹，使 `SKILL.md` 位于此文件夹根部。若无法确定宿主或目录，只询问这项缺失信息。
 
 ### 2. 获取完整仓库
 
-使用用户提供的本仓库 GitHub 链接。用户指定分支、标签或提交时遵循该版本；否则使用远端默认分支。README 中的上游来源链接用于署名，不能代替用户指定的安装来源。
+使用用户提供的本仓库 GitHub 链接。用户指定分支、标签或提交时遵循该版本；2.0 选择 v2，旧版选择 main。安装新版本前说明两者可并存。未指定版本时请用户选择，绝不在旧版目录切分支或覆盖安装。README 中的上游来源链接用于署名，不能代替用户指定的安装来源。
 
 当前发布仓库为 [Ali-Aria/aria-animator](https://github.com/Ali-Aria/aria-animator)。
 
 手动安装且目标目录不存在时，可执行以下命令。先把占位符替换为实际值，并按当前 shell 正确引用路径：
 
 ```text
-git clone "<用户提供的本仓库 GitHub URL>" "<宿主实际 skills 目录>/aria-animator"
+git clone --branch v2 --single-branch "<用户提供的本仓库 GitHub URL>" "<宿主实际 skills 目录>/aria-animator-v2"
 ```
 
 没有 Git 时，可下载所选版本的完整源码归档并解压到相同位置。保留目录结构，包括 `references/`、`scripts/`、`agents/` 和 `assets/`。不要只下载 `SKILL.md`。
@@ -44,7 +44,7 @@ git clone "<用户提供的本仓库 GitHub URL>" "<宿主实际 skills 目录>/
 python "<实际 Skill 安装目录>/scripts/setup.py" --workspace-root "<用户选择的成品保存目录>" --install-fonts
 ```
 
-命令在所选目录创建 `_shared` 和空白配音配置，从 [LxgwWenKai 官方 GitHub](https://github.com/lxgw/LxgwWenKai) 下载字体，并把保存目录记入本机 `locations.json`。后续脚本自动复用所选共享库，不覆盖用户设置。安装阶段不创建具体视频文件夹。
+命令在所选目录创建 `_shared` 和空白配音配置，校验并复制内置思源黑体 SC，并把保存目录记入本机 `locations.json`。后续脚本自动复用所选共享库，不覆盖用户设置。安装阶段不创建具体视频文件夹。
 
 根据实际输出，向用户展示以下绝对路径和用途：
 
@@ -65,21 +65,21 @@ python "<实际 Skill 安装目录>/scripts/setup.py" --workspace-root "<用户�
 
 ### 4. 验证并报告结果
 
-检查根部 `SKILL.md` 的 `name` 为 `aria-animator`，并确认以下资源存在：
+检查根部 `SKILL.md` 的 `name` 为 `aria-animator-v2`，并确认以下资源存在：
 
 - `scripts/setup.py`、`scripts/shared_config.py` 和 `scripts/synthesize_doubao.py`。
 - `references/first-use.md`、`references/shared-dependencies.md` 和 `references/review-checkpoints.md`。
 - `references/information-design.md`、`references/voiceover-writing.md`、`references/fonts.md` 和 `references/code-motion-design.md`。
-- `assets/LxgwFont.tsx`、`assets/tts-config.example.json`、`assets/shot-library/shot-library.json` 和 `agents/openai.yaml`。
+- `assets/SourceHanFont.tsx`、`assets/tts-config.example.json`、`assets/video-shotcraft/SOURCE.json` 和 `agents/openai.yaml`。
 
-检查初始化的实际退出状态和输出；下载或初始化失败时报告具体错误和未完成步骤。字体下载成功时确认 Regular、Medium 两个字体文件及 OFL 许可证齐全，不把仅创建字体目录视为安装成功。
+检查初始化的实际退出状态和输出；复制或初始化失败时报告具体错误和未完成步骤。字体复制成功时确认 Regular、Bold 两个字体文件及 OFL 许可证齐全，不把仅创建字体目录视为安装成功。
 
-安装完成与配音配置完成分别报告。凭证留空不影响 Skill 文件安装，但不能声称已经验证配音服务。安装时不调用真实 TTS，不渲染测试视频。视频所需的 Node.js、Remotion、浏览器和媒体工具按 [运行环境](README.md#运行环境) 与 [项目依赖](references/shared-dependencies.md) 在制作前检查。
+安装完成与配音配置完成分别报告。凭证留空不影响 Skill 文件安装，但不能声称已经验证配音服务。安装时不调用真实 TTS，不渲染测试视频。视频所需的 Node.js、Remotion、浏览器和媒体工具按 [运行环境](README.md#首次使用) 与 [项目依赖](references/shared-dependencies.md) 在制作前检查。
 
 如宿主需要重新加载或新开会话才能发现 Skill，按其实际机制提示用户。给出调用示例：
 
 ```text
-使用 aria-animator（阿梨动画机），根据这些材料帮我做个视频。
+使用 aria-animator-v2（阿梨动画机 2.0），根据这些材料帮我做个视频。
 ```
 
 告诉用户可以提供主题、文本或图片材料，有其他偏好时再补充。配音、字体和制作流程由 Skill 默认规则决定，无需用户在调用提示词中逐项指定。后续制作遵循 [确认节点](references/review-checkpoints.md)。用户明确授权跳过某项确认时，按授权范围继续。
@@ -91,18 +91,14 @@ python "<实际 Skill 安装目录>/scripts/setup.py" --workspace-root "<用户�
 - 按 [首次使用引导](references/first-use.md) 复用所选成品保存目录，在其中为本片建立独立文件夹，与 `_shared` 并列。尚未选择时先完成目录引导；已有项目复用原位置。制作和交付时展示项目、预览与成片的实际绝对路径。
 - 写稿前阅读 [信息分工](references/information-design.md) 和 [口播写作](references/voiceover-writing.md)。口播讲因果、判断和必要条件，画面承接有依据的可视细节并留出阅读时间。交稿前完成逐句检查。
 - 配音前按 [豆包配音](references/doubao-tts.md) 编排已确认正文的语义分段，通过 `--segments-json` 提交，按需指定段后停顿。脚本默认每段最多 300 个字符，超长自动拆分并拼接；保留分段音频和实测时间。分段不改正文，不逐句添加固定静音。
-- 默认使用极简 2D 与 `process` 节奏，画布采用所选配色预设的纸色（`BG`）。阅读 [process 接入](references/process-production.md)，将参数接到主体变化和镜头任务中，保留跨段接续。
-- 按 [配色规则](references/color-presets.md) 为全片选择一套预设。仅在交付平台或明确制作要求需要时将画布改为纯白，其他语义色沿用预设。各配色共用霞鹜文楷真实 Medium 500，次要长说明可用 Regular 400；按 [字体接入](references/fonts.md) 加载本地字体，禁用合成字重。
-- 按 [视觉设计](references/code-motion-design.md#统一轮廓线宽) 检查轮廓。1080p 落稳画面中，主体默认 8 px、连线 6 px、辅助细节 4 px。检查缩放后的实际粗细，不再叠加旧版 `strokeScale: 1.8`。
-- 按 [制作检查](references/production-and-qc.md) 审阅完整预览，核对阅读时间、真实字体、连续动作和声音。静态检查不能代替播放与听检。
-
-默认先确认口播，再合成配音和实现视频；完整低清预览确认后，再渲染正式版。沿用用户已给出的确认或跳过授权，不新增风格、模板或音效审批。
+- 新片与整片重做先确认风格帧，按 [配色规则](references/color-presets.md) 与[字体接入](references/fonts.md) 使用思源黑体 SC 700/400，旧片保留原设计。
+- 默认使用 process，按 [镜头检索](references/ui-motion-shot-library.md) 与 [制作检查](references/production-and-qc.md) 完成编排与验收。用户明确授权跳过确认时按范围继续。
 
 ## 仓库维护
 
 修改前检查 Git 状态和差异，保留用户已有修改、共享配置和无关项目。用户要求推送时，检查远端与分支，只提交本次任务相关文件，不强制推送。
 
-更新规则时，同步核对 [SKILL.md](SKILL.md)、对应参考文档、[README.md](README.md) 和本文。涉及默认字体或字重时，同时核对 `assets/LxgwFont.tsx`；不要把静态文档更新报告成已完成渲染验证。
+更新规则时，同步核对 [SKILL.md](SKILL.md)、对应参考文档、[README.md](README.md) 和本文。涉及默认字体或字重时，同时核对 `assets/SourceHanFont.tsx`；不要把静态文档更新报告成已完成渲染验证。
 
 文档修改检查相对链接、标题锚点、命令、字段和路径是否与源码一致。涉及初始化、配音封装或浏览器发现时，使用已确认的 Python 运行现有离线测试：
 
@@ -110,6 +106,6 @@ python "<实际 Skill 安装目录>/scripts/setup.py" --workspace-root "<用户�
 python -m unittest discover -s tests -v
 ```
 
-涉及镜头运行时或项目依赖时，按 `assets/shot-library/package.json` 和对应测试检查。使用已有环境，依赖缺失时如实说明未完成的检查。离线测试无需真实 TTS 凭证，不调用线上配音，也不修改用户的共享配置。
+镜头更新执行 [快照和运行时测试](references/shot-library-maintenance.md)。涉及旧镜头运行时或项目依赖时，按 `assets/shot-library/package.json` 和对应测试检查。使用已有环境，依赖缺失时如实说明未完成的检查。离线测试无需真实 TTS 凭证，不调用线上配音，也不修改用户的共享配置。
 
 提交前检查 `git diff --check` 和待提交文件。不要提交 API Key、个人配音配置、依赖目录或临时检查产物。报告实际完成的检查、提交和推送结果。

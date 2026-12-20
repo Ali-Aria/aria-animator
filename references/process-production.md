@@ -1,25 +1,16 @@
 # process 制作与接入
 
-默认主动使用 `process`。先把内容组织成输入、动作、响应和结果，再安排镜头与节奏。画布按 [配色规则](color-presets.md) 使用所选预设的纸色，证据落稳后固定阅读，主体动作与镜头变化由内容决定。
+本文件负责运行时、参数消费和组件生命周期。动作与时间配置见 [动作编排](motion-production-patterns.md)。
 
-## 选择动作机制
+## 按方案实现与复用
 
-制作前检索 `assets/shot-library/shot-library.json`。按内容选择、改编或组合，不必向用户列出候选并等待选择。下列组合适合技术讲解：
+先按 [口播选镜](ui-motion-shot-library.md) 从 `assets/video-shotcraft/` 选定卡片与样式，读取准确源码后改编。只复制实际使用的源码、共享组件和纹理，项目运行不依赖技能安装目录。
 
-| 内容 | 可用机制 | 需要呈现的变化 |
-| --- | --- | --- |
-| 调查、分析或处理流程 | 持续知识画布 `wide-knowledge-world` | 同一请求或数据进入下一环节，镜头跟随接收方 |
-| 自然语言驱动工具 | 提示词工作流 `ui-ae-prompt-agent-flow` | 输入变成请求，接收方响应，工作开始 |
-| 解包、分类或汇合 | 群聚重组 `ui-ae-card-swarm-timeline` | 已有部件错峰拆分或汇合，保留身份与因果 |
-| 函数调用或模块关系 | 节点聚焦 `wide-relationship-focus` | 局部近景看连接，整体景别看上下文 |
+`assets/motion-support/src/runtime.ts` 保留通用时间控制；它不选择镜头。上游镜头没有 `motionProfile` 参数时，由项目适配层映射事件与局部时间，保留卡片主动作的阶段与缓动。
 
-复用机制，重做构图、标签和顺序。其他题材可选别的镜头或原创动作，记录理由。镜头移动要有关注点和目的地。主体正在充分解释关系时可以停住。
+## 消费动作参数
 
-## 把配置接到动作
-
-沿用 `src/data/choreography-plan.json`。记录 `motionProfile`、事件窗口、镜头轨迹、阅读窗口和对应源码位置。
-
-默认复用动作运行时，或实现等效的帧驱动控制器。下例中的 `clock` 实际控制出现时差、位移和执行进度：
+`motionClock()` 的返回值须进入控制器，或实现等效的帧驱动控制。下面消费错峰、入场时长、位移倍率和动作进度：
 
 ```tsx
 const clock = motionClock(displayFrame, fps, {
@@ -37,11 +28,9 @@ const action = clock.progress('action', {
 });
 ```
 
-用 `action` 控制真实传递、拆分、装配或状态变化。明示事件时长优先于默认值，阅读停顿独立安排。
+`action` 应控制实际传递、拆分、装配或状态变化。仅填写 `process`、改标签或改变透明度，无法实现计划中的过程。
 
-禁止独立调用 `motionClock()` 后丢弃结果。仅在 JSON 中填入 `process`，或只改变字幕、标签和透明度，不能证明动态过程已经实现。
-
-在计划中增加 `runtimeBindings`，注明配置消费位置和主要事件的实现。例如：
+在编排计划中记录 `runtimeBindings`，指出参数消费和事件实现的位置：
 
 ```json
 {
@@ -52,12 +41,9 @@ const action = clock.progress('action', {
 }
 ```
 
-制作后运行 `node <技能目录>/scripts/audit-motion.mjs <项目目录>`。脚本检查计划结构、源码位置和明显丢弃的节奏调用。它不证明画面生动，实际消费和动作含义仍须审阅。
-脚本使用项目已有的 `@babel/parser` 解析 TSX。依赖缺失时报告具体错误，按共享依赖规则处理，脚本不安装包。
-
 ## 截图进出场
 
-把 `runtime.ts`、`evidence.ts` 和 `EvidenceTransition.tsx` 从镜头库复制到项目的 `src/motion/`。容器放在移动世界之外，包含完整图片、白底和来源对应的强调层。字幕保留在容器外。
+按 [证据展示规则](code-motion-design.md#展示证据图片) 布置图层，从 `assets/motion-support/src/` 复制 `EvidenceTransition.tsx`、`evidence.ts` 和 `runtime.ts`。这是完整证据阅读的基础层，不承担镜头选型。
 
 ```tsx
 <EvidenceTransition
@@ -71,14 +57,39 @@ const action = clock.progress('action', {
 </EvidenceTransition>
 ```
 
-`start` 表示入场已经落稳，`end` 表示出场开始。默认在 `start - 0.4` 秒到 `start` 秒入场，在 `end` 秒到 `end + 0.3` 秒出场。阅读区间位移严格为 0。
+`start` 是入场已落稳的时间，`end` 是出场开始的时间。默认入场在 `start - 0.4` 秒至 `start` 秒完成，出场在 `end` 秒至 `end + 0.3` 秒完成。阅读窗口沿用原计划，过渡放在窗口外；冲突时调整过渡并记录原因。
 
-图片组件须在完整过渡窗口内存在。用原来的 `start <= time < end` 条件卸载组件，会截断动画。连续两张截图允许过渡交叠，分别保留两个图层，由进入的截图接管画面。截图退出前，让下一主体就绪。
+入场默认 ease-out-back，略微越位后落稳；出场默认 ease-in-out。用户要求静态展示时传入 `enabled={false}`。
 
-`enabled={false}` 用于用户要求静态展示。调整片头、片尾或短阅读段的过渡时，保留配音和字幕时间，另记实际窗口。
+组件须覆盖完整过渡窗口。原来的 `start <= time < end` 挂载条件会截断动画。连续截图可在过渡中交叠，由新图接管；截图退出前让下一主体就绪。
 
-## 验收当前效果
+### 防止进出场露底与闪烁
 
-审阅包含主体接续的连续片段。确认主体变形、拆分、传递和接收方反馈实际可见，镜头揭示了对应关系。读图时保持静止，主动停顿注明阅读用途。
+截图和强调层共用移动容器；整屏底色使用固定屏幕遮罩。遮罩覆盖量按 `evidenceMatte()` 计算，并在视窗边界截断。入场回弹越过零点时保持整屏覆盖，避免移动底板的另一侧露出旧画面。阅读期保持零位移。
 
-从新渲染结果填写 `qc/workflow-evidence.json`。记录参数消费位置、动作采样帧、跨段边界和截图三个阶段。检查证据绑定当前源码和素材校验值。正常速度观看、连续帧审阅和音频听检分别记录，未执行的检查不能写成通过。
+区分“返回原过程”和“退出后进入新场景”。返回原过程时保留原世界；进入新场景时，在证据完全覆盖画面后准备并交接底层，退出直接揭示下一场景。禁止先露出旧画面，再在退出末尾硬切。
+
+以下示例用于不透明整屏证据与两个独立场景。`start` 是已落稳的阅读起点，此时交接不可见。若证据透明或只占局部，使用独立转场；同一连续世界仍保留原控制器。
+
+```tsx
+const time = displayFrame / fps;
+const showNext = time >= evidenceWindow.start;
+return <>
+  {showNext ? <NextScene time={time} /> : <PreviousScene time={time} />}
+  <EvidenceTransition time={time} {...evidenceWindow}>
+    <EvidenceImageAndEmphasis />
+  </EvidenceTransition>
+</>;
+```
+
+将交接帧和下一场景就绪时间写入边界计划。不得依赖随机加载、渲染顺序或播放器缓存掩盖切换；图片与字体在对应帧完成加载后才交付渲染结果。
+
+## 场景转场
+
+从新库的 `transition` 类别选择符合前后语义与空间关系的卡片，例如 `line-carry-transition` 或 `bottom-push-stack-wipe`。读准确源码，将示例的前后内容改为本次真实场景。简单过场可自行实现，不依赖已移除的旧模板。
+
+按 [切换规则](scene-organization.md#画面切换默认规则) 接入真实前后场景与边界窗口。两侧图层覆盖完整过渡，字幕和音频保持各自时间线；转场窗口结束后移除旧场景，避免未运动的旧背景残留。
+
+同一过程继续使用共享世界。转场不能替代已计划的主体传递或变形；空间接续按 [场景组织](scene-organization.md) 实现。
+
+完成接入后按 [制作检查](production-and-qc.md) 验证参数消费、实际画面与截图生命周期。

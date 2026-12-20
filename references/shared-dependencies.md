@@ -8,13 +8,13 @@
 _shared/
 ├── config/tts.json
 ├── tts/pronunciations.json
-├── fonts/LxgwWenKai/
+├── fonts/source-han-sans/
 └── cache/
 ```
 
 `tts.json` 保存用户音色与 Key。项目只保存合成音频和必要的非敏感参数，不复制此文件。字体从共享库复制到项目，保证项目交付后仍能加载。更新 Skill 时保留共享库。
 
-新安装在用户主目录下的 `.aria-animator/locations.json` 记录成品保存目录，不含配音凭证。该文件不存在时复用旧版 `.motion-explainer-studio/locations.json`，不另建记录。脚本依次使用显式 `--shared-root`、`ARIA_ANIMATOR_SHARED`、旧版 `MOTION_EXPLAINER_SHARED`、已记录目录的 `_shared`。
+新安装在用户主目录下的 `.aria-animator-v2/locations.json` 记录成品保存目录，不含配音凭证。该文件不存在时按顺序读取 `.aria-animator/locations.json`、`.motion-explainer-studio/locations.json`，不另建记录。脚本依次使用显式 `--shared-root`、`ARIA_ANIMATOR_SHARED`、旧版 `MOTION_EXPLAINER_SHARED`、已记录目录的 `_shared`。
 
 无目录记录时兼容已有的 `.aria-animator/shared` 或 `.motion-explainer-studio/shared` 配置。首次初始化必须先选择保存位置；新安装不自动在用户主目录创建共享库。切换记录不会迁移旧配置。
 
@@ -24,7 +24,7 @@ _shared/
 
 Node.js 最低版本为 22.18.0，推荐使用 Node.js 24。先检查 `node --version` 和 `npm --version`。动作测试直接导入 `.ts` 文件，需要 Node.js 原生类型移除支持；低版本先升级再运行。镜头库的 `package.json` 已声明 `engines.node`，npm 默认可能只警告，不能据此跳过版本检查。
 
-镜头库的 [package.json](../assets/shot-library/package.json) 与同目录 `package-lock.json` 提供当前依赖版本基线。制作独立项目时，把两份清单复制到该项目，按项目内容调整入口后再安装。使用相同版本的 Remotion 系列包，检查 Node.js 是否满足这些包的 engines 要求。
+兼容目录中旧镜头库的 [package.json](../assets/shot-library/package.json) 与同目录 `package-lock.json` 提供当前依赖版本基线。制作独立项目时，把两份清单复制到该项目，按项目内容调整入口后再安装。使用相同版本的 Remotion 系列包，检查 Node.js 是否满足这些包的 engines 要求。
 
 确认目标项目的 `node_modules` 不是链接到其他项目的共享目录后，可在该项目运行 `npm ci`。不要在带有依赖链接的目录运行会修改依赖树的 npm 命令。维护已有项目时沿用其依赖与锁文件，不覆盖用户现有清单。
 

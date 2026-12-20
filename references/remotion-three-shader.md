@@ -34,7 +34,7 @@ effect decision; do not migrate engines to obtain quality without checking the r
 ### Direct canvas with pinned local modules
 
 When the adapter packages are absent, copy `assets/three-shader-starter/src`, `tsconfig.json` and
-`remotion.config.ts` into an initialized independent Remotion project. The starter
+`remotion.config.ts` into a project created with the workspace's existing scaffold. The starter
 includes Three.js r180 (`0.180.0`) and its MIT license in src/vendor. Do not npm-install into a shared
 junction project. Local vendored modules are project source, not a new dependency tree.
 
@@ -136,7 +136,6 @@ frozen. Compare decoded lossless stills during the hold, and report unavailable 
 honestly. Preserve editable visual layers, final narration and measured timing; confirm the export contains
 the approved narration.
 
-Save validation evidence from the current machine in the project's `qc/` directory. Historical
-machine-specific reports are excluded from the distribution. Fixture checks validate the render
-bridge and demonstration mechanisms; they do not certify a new production's visual timing,
-facts, assets or shot design.
+Starter validation evidence is in `assets/three-shader-starter/validation.json`. It validates the
+render bridge and demonstration mechanisms; it does not certify a new production's visual timing,
+facts, assets or shot design. The approved RTX pilot is a design example, not a universal style.

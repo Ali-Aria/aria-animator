@@ -1,0 +1,1052 @@
+[
+  {
+    "card": "assemble-then-type-flyin",
+    "style": "assemble-then-type-flyin",
+    "component": "AssembleThenTypeFlyin",
+    "source": "demos/effects/assemble-then-type-flyin/AssembleThenTypeFlyin.tsx",
+    "durationExport": "ASSEMBLE_THEN_TYPE_FLYIN_DURATION"
+  },
+  {
+    "card": "aurora-bloom-bg-flip",
+    "style": "aurora-bloom-bg-flip",
+    "component": "AuroraBloomBgFlip",
+    "source": "demos/effects/aurora-bloom-bg-flip/AuroraBloomBgFlip.tsx",
+    "durationExport": "AURORA_BLOOM_BG_FLIP_DURATION"
+  },
+  {
+    "card": "autolayout-gap-dial",
+    "style": "autolayout-gap-dial",
+    "component": "AutolayoutGapDial",
+    "source": "demos/interaction/autolayout-gap-dial/AutolayoutGapDial.tsx",
+    "durationExport": "AUTOLAYOUT_GAP_DIAL_DURATION"
+  },
+  {
+    "card": "avatar-bracket-carousel",
+    "style": "avatar-bracket-carousel",
+    "component": "AvatarBracketCarousel",
+    "source": "demos/ui-entrance/avatar-bracket-carousel/AvatarBracketCarousel.tsx",
+    "durationExport": "AVATAR_BRACKET_CAROUSEL_DURATION"
+  },
+  {
+    "card": "basic-3d-scene",
+    "style": "basic-3d-scene",
+    "component": "Basic3DScene",
+    "source": "demos/camera/basic-3d-scene/Basic3DScene.tsx",
+    "durationExport": "BASIC_3D_SCENE_DURATION"
+  },
+  {
+    "card": "beat-cut-moves",
+    "style": "paparazzi-flash",
+    "component": "PaparazziFlash",
+    "source": "demos/rhythm/beat-cut-moves/PaparazziFlash.tsx",
+    "durationExport": "PAPARAZZI_FLASH_DURATION"
+  },
+  {
+    "card": "beat-step-list-theme-cycle",
+    "style": "beat-step-list-theme-cycle",
+    "component": "BeatStepListThemeCycle",
+    "source": "demos/rhythm/beat-step-list-theme-cycle/BeatStepListThemeCycle.tsx",
+    "durationExport": "BEAT_STEP_LIST_THEME_CYCLE_DURATION"
+  },
+  {
+    "card": "before-after-slider-scrub",
+    "style": "before-after-slider-scrub",
+    "component": "BeforeAfterSliderScrub",
+    "source": "demos/data/before-after-slider-scrub/BeforeAfterSliderScrub.tsx",
+    "durationExport": "BEFORE_AFTER_SLIDER_SCRUB_DURATION"
+  },
+  {
+    "card": "bezier-source-converge-merge",
+    "style": "bezier-source-converge-merge",
+    "component": "BezierSourceConvergeMerge",
+    "source": "demos/ui-entrance/bezier-source-converge-merge/BezierSourceConvergeMerge.tsx",
+    "durationExport": "BEZIER_SOURCE_CONVERGE_MERGE_DURATION"
+  },
+  {
+    "card": "blur-slide",
+    "style": "blur-slide",
+    "component": "BlurSlide",
+    "source": "demos/typography/blur-slide/BlurSlide.tsx",
+    "durationExport": "BLUR_SLIDE_DURATION"
+  },
+  {
+    "card": "bottom-push-stack-wipe",
+    "style": "bottom-push-stack-wipe",
+    "component": "BottomPushStackWipe",
+    "source": "demos/transition/bottom-push-stack-wipe/BottomPushStackWipe.tsx",
+    "durationExport": "BOTTOM_PUSH_STACK_WIPE_DURATION"
+  },
+  {
+    "card": "brace-expand",
+    "style": "brace-expand",
+    "component": "BraceExpand",
+    "source": "demos/typography/brace-expand/BraceExpand.tsx",
+    "durationExport": "BRACE_EXPAND_DURATION"
+  },
+  {
+    "card": "brand-frame-snap",
+    "style": "brand-frame-snap",
+    "component": "BrandFrameSnap",
+    "source": "demos/effects/brand-frame-snap/BrandFrameSnap.tsx",
+    "durationExport": "BRAND_FRAME_SNAP_DURATION"
+  },
+  {
+    "card": "brand-ink-open",
+    "style": "brand-ink-open",
+    "component": "BrandInkOpen",
+    "source": "demos/typography/brand-ink-open/BrandInkOpen.tsx",
+    "durationExport": "BRAND_INK_OPEN_DURATION"
+  },
+  {
+    "card": "canvas-materialize-moves",
+    "style": "panel-to-canvas",
+    "component": "PanelToCanvasMaterialize",
+    "source": "demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+    "durationExport": "PANEL_TO_CANVAS_MATERIALIZE_DURATION"
+  },
+  {
+    "card": "canvas-materialize-moves",
+    "style": "diagram-cascade",
+    "component": "DiagramCascadeBuild",
+    "source": "demos/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx",
+    "durationExport": "DIAGRAM_CASCADE_BUILD_DURATION"
+  },
+  {
+    "card": "card-flip-reveal",
+    "style": "card-flip-reveal",
+    "component": "CardFlipReveal",
+    "source": "demos/transition/card-flip-reveal/CardFlipReveal.tsx",
+    "durationExport": "CARD_FLIP_REVEAL_DURATION"
+  },
+  {
+    "card": "card-flock-tumble",
+    "style": "card-flock-tumble",
+    "component": "CardFlockTumble",
+    "source": "demos/transition/card-flock-tumble/CardFlockTumble.tsx",
+    "durationExport": "CARD_FLOCK_TUMBLE_DURATION"
+  },
+  {
+    "card": "card-stack",
+    "style": "card-stack",
+    "component": "CardStack",
+    "source": "demos/ui-entrance/card-stack/CardStack.tsx",
+    "durationExport": "CARD_STACK_DURATION"
+  },
+  {
+    "card": "carousel-3d",
+    "style": "carousel-3d",
+    "component": "Carousel3D",
+    "source": "demos/ui-entrance/carousel-3d/Carousel3D.tsx",
+    "durationExport": "CAROUSEL_3D_DURATION"
+  },
+  {
+    "card": "chart-live-moves",
+    "style": "oscilloscope-stream",
+    "component": "OscilloscopeStreamV2",
+    "source": "demos/data/chart-live-moves/OscilloscopeStreamV2.tsx",
+    "durationExport": "OSCILLOSCOPE_STREAM_V2_DURATION"
+  },
+  {
+    "card": "chart-live-moves",
+    "style": "unit-dot-swarm-regroup",
+    "component": "UnitDotSwarmRegroupV2",
+    "source": "demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx",
+    "durationExport": "UNIT_DOT_SWARM_REGROUP_V2_DURATION"
+  },
+  {
+    "card": "chart-live-moves",
+    "style": "axis-rescale-shock",
+    "component": "AxisRescaleShockV2",
+    "source": "demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+    "durationExport": "AXIS_RESCALE_SHOCK_V2_DURATION"
+  },
+  {
+    "card": "chip-grid-single-select-blackout",
+    "style": "chip-grid-single-select-blackout",
+    "component": "ChipGridSingleSelectBlackout",
+    "source": "demos/interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx",
+    "durationExport": "CHIP_GRID_SINGLE_SELECT_BLACKOUT_DURATION"
+  },
+  {
+    "card": "circle-match-iris",
+    "style": "circle-match-iris",
+    "component": "CircleMatchIris",
+    "source": "demos/transition/circle-match-iris/CircleMatchIris.tsx",
+    "durationExport": "CIRCLE_MATCH_IRIS_DURATION"
+  },
+  {
+    "card": "cloner-depth-echo",
+    "style": "cloner-depth-echo",
+    "component": "ClonerDepthEcho",
+    "source": "demos/ui-entrance/cloner-depth-echo/ClonerDepthEcho.tsx",
+    "durationExport": "CLONER_DEPTH_ECHO_DURATION"
+  },
+  {
+    "card": "collab-cursor-moves",
+    "style": "cast-ensemble",
+    "component": "CursorCastEnsemble",
+    "source": "demos/interaction/collab-cursor-moves/CursorCastEnsemble.tsx",
+    "durationExport": "CURSOR_CAST_ENSEMBLE_DURATION"
+  },
+  {
+    "card": "countdown-arc-scatter",
+    "style": "countdown-arc-scatter",
+    "component": "CountdownArcScatter",
+    "source": "demos/typography/countdown-arc-scatter/CountdownArcScatter.tsx",
+    "durationExport": "COUNTDOWN_ARC_SCATTER_DURATION"
+  },
+  {
+    "card": "crane-rise-reveal",
+    "style": "crane-rise-reveal",
+    "component": "CraneRiseReveal",
+    "source": "demos/opening/crane-rise-reveal/CraneRiseReveal.tsx",
+    "durationExport": "CRANE_RISE_REVEAL_DURATION"
+  },
+  {
+    "card": "crash-zoom-punch",
+    "style": "crash-zoom-punch",
+    "component": "CrashZoomReal",
+    "source": "demos/camera/crash-zoom-punch/CrashZoomReal.tsx",
+    "durationExport": "CRASHZOOM_DUR"
+  },
+  {
+    "card": "cursor-flyover",
+    "style": "cursor-flyover",
+    "component": "CursorFlyover",
+    "source": "demos/camera/cursor-flyover/CursorFlyover.tsx",
+    "durationExport": "CURSOR_FLYOVER_DURATION"
+  },
+  {
+    "card": "dataviz-landscape-open",
+    "style": "dataviz-landscape-open",
+    "component": "DatavizLandscapeOpen",
+    "source": "demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+    "durationExport": "DATAVIZ_LANDSCAPE_OPEN_DURATION"
+  },
+  {
+    "card": "deck-deal-flyin",
+    "style": "deck-deal-flyin",
+    "component": "DeckDealFlyin",
+    "source": "demos/ui-entrance/deck-deal-flyin/DeckDealFlyin.tsx",
+    "durationExport": "DECK_DEAL_FLYIN_DURATION"
+  },
+  {
+    "card": "depth-layer-moves",
+    "style": "multiplane",
+    "component": "MultiplaneReal",
+    "source": "demos/camera/depth-layer-moves/MultiplaneReal.tsx",
+    "durationExport": "MULTIPLANE_DUR"
+  },
+  {
+    "card": "doc-park-left-pill-deal",
+    "style": "doc-park-left-pill-deal",
+    "component": "DocParkLeftPillDeal",
+    "source": "demos/ui-entrance/doc-park-left-pill-deal/DocParkLeftPillDeal.tsx",
+    "durationExport": "DOC_PARK_LEFT_PILL_DEAL_DURATION"
+  },
+  {
+    "card": "document-typewriter-reveal",
+    "style": "document-typewriter-reveal",
+    "component": "DocumentTypewriterReveal",
+    "source": "demos/ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx",
+    "durationExport": "DOCUMENT_TYPEWRITER_REVEAL_DURATION"
+  },
+  {
+    "card": "draw-svg-trace",
+    "style": "draw-svg-trace",
+    "component": "DrawSvgTrace",
+    "source": "demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+    "durationExport": "DRAW_SVG_TRACE_DURATION"
+  },
+  {
+    "card": "element-body-moves",
+    "style": "contact-shadow-lift",
+    "component": "ContactShadowLift",
+    "source": "demos/ui-entrance/element-body-moves/ContactShadowLift.tsx",
+    "durationExport": "CONTACT_SHADOW_LIFT_DURATION"
+  },
+  {
+    "card": "flying-words",
+    "style": "flying-words",
+    "component": "FlyingWords",
+    "source": "demos/typography/flying-words/FlyingWords.tsx",
+    "durationExport": "FLYING_WORDS_DURATION"
+  },
+  {
+    "card": "fracture",
+    "style": "fracture",
+    "component": "Fracture",
+    "source": "demos/opening/fracture/Fracture.tsx",
+    "durationExport": "FRACTURE_DURATION"
+  },
+  {
+    "card": "fui-hud-moves",
+    "style": "reticle-lock-on",
+    "component": "ReticleLockOn",
+    "source": "demos/effects/fui-hud-moves/ReticleLockOn.tsx",
+    "durationExport": "RETICLE_LOCK_ON_DURATION"
+  },
+  {
+    "card": "gauge-readout-moves",
+    "style": "needle-sweep-selftest",
+    "component": "NeedleSweepSelftest",
+    "source": "demos/data/gauge-readout-moves/NeedleSweepSelftest.tsx",
+    "durationExport": "NEEDLE_SWEEP_SELFTEST_DURATION"
+  },
+  {
+    "card": "gauge-readout-moves",
+    "style": "tape-scroll-fixed-pointer",
+    "component": "TapeScrollFixedPointer",
+    "source": "demos/data/gauge-readout-moves/TapeScrollFixedPointer.tsx",
+    "durationExport": "TAPE_SCROLL_FIXED_POINTER_DURATION"
+  },
+  {
+    "card": "glass-pill-dictation-typing",
+    "style": "glass-pill-dictation-typing",
+    "component": "GlassPillDictationTyping",
+    "source": "demos/interaction/glass-pill-dictation-typing/GlassPillDictationTyping.tsx",
+    "durationExport": "GLASS_PILL_DICTATION_TYPING_DURATION"
+  },
+  {
+    "card": "glitch-cycle",
+    "style": "glitch-cycle",
+    "component": "GlitchCycle",
+    "source": "demos/typography/glitch-cycle/GlitchCycle.tsx",
+    "durationExport": "GLITCH_CYCLE_DURATION"
+  },
+  {
+    "card": "glow-flyline-moves",
+    "style": "glow-orb-ambient",
+    "component": "GlowOrbAmbient",
+    "source": "demos/effects/glow-flyline-moves/GlowOrbAmbient.tsx",
+    "durationExport": "GLOW_ORB_AMBIENT_DURATION"
+  },
+  {
+    "card": "glow-flyline-moves",
+    "style": "flyline-arc",
+    "component": "FlylineArc",
+    "source": "demos/effects/glow-flyline-moves/FlylineArc.tsx",
+    "durationExport": "FLYLINE_ARC_DURATION"
+  },
+  {
+    "card": "glow-flyline-moves",
+    "style": "orb-flyline-relay",
+    "component": "OrbFlylineRelay",
+    "source": "demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx",
+    "durationExport": "ORB_FLYLINE_RELAY_DURATION"
+  },
+  {
+    "card": "gradient-transition",
+    "style": "gradient-transition",
+    "component": "GradientTransition",
+    "source": "demos/transition/gradient-transition/GradientTransition.tsx",
+    "durationExport": "GRADIENT_TRANSITION_DURATION"
+  },
+  {
+    "card": "gradient-word-sweep",
+    "style": "gradient-word-sweep",
+    "component": "GradientWordSweep",
+    "source": "demos/typography/gradient-word-sweep/GradientWordSweep.tsx",
+    "durationExport": "GRADIENT_WORD_SWEEP_DURATION"
+  },
+  {
+    "card": "grain-dissolve",
+    "style": "grain-dissolve",
+    "component": "GrainDissolve",
+    "source": "demos/outro/grain-dissolve/GrainDissolve.tsx",
+    "durationExport": "GRAIN_DISSOLVE_DURATION"
+  },
+  {
+    "card": "graze-face-tour",
+    "style": "graze-face-tour",
+    "component": "GrazeFaceTour",
+    "source": "demos/camera/graze-face-tour/GrazeFaceTour.tsx",
+    "durationExport": "GRAZE_FACE_TOUR_DURATION"
+  },
+  {
+    "card": "hashtag-to-pill-materialize",
+    "style": "hashtag-to-pill-materialize",
+    "component": "HashtagToPillMaterialize",
+    "source": "demos/interaction/hashtag-to-pill-materialize/HashtagToPillMaterialize.tsx",
+    "durationExport": "HASHTAG_TO_PILL_MATERIALIZE_DURATION"
+  },
+  {
+    "card": "icon-field-colorize",
+    "style": "icon-field-colorize",
+    "component": "IconFieldColorize",
+    "source": "demos/opening/icon-field-colorize/IconFieldColorize.tsx",
+    "durationExport": "ICON_FIELD_COLORIZE_DURATION"
+  },
+  {
+    "card": "icon-performance-moves",
+    "style": "attention-bounce",
+    "component": "AttentionBounce",
+    "source": "demos/effects/icon-performance-moves/AttentionBounce.tsx",
+    "durationExport": "ATTENTION_BOUNCE_DURATION"
+  },
+  {
+    "card": "impact-feedback",
+    "style": "hit-counter",
+    "component": "HitCounter",
+    "source": "demos/effects/impact-feedback/HitCounter.tsx",
+    "durationExport": "HIT_COUNTER_DURATION"
+  },
+  {
+    "card": "impact-feedback",
+    "style": "anime-impact",
+    "component": "AnimeImpact",
+    "source": "demos/effects/impact-feedback/AnimeImpact.tsx",
+    "durationExport": "ANIME_IMPACT_DURATION"
+  },
+  {
+    "card": "integration-hub-map",
+    "style": "integration-hub-map",
+    "component": "IntegrationHubMap",
+    "source": "demos/ui-entrance/integration-hub-map/IntegrationHubMap.tsx",
+    "durationExport": "INTEGRATION_HUB_MAP_DURATION"
+  },
+  {
+    "card": "lead-word-zoom-assemble",
+    "style": "lead-word-zoom-assemble",
+    "component": "LeadWordZoomAssemble",
+    "source": "demos/typography/lead-word-zoom-assemble/LeadWordZoomAssemble.tsx",
+    "durationExport": "LEAD_WORD_ZOOM_ASSEMBLE_DURATION"
+  },
+  {
+    "card": "letterspace-materialize",
+    "style": "letterspace-materialize",
+    "component": "LetterspaceMaterialize",
+    "source": "demos/opening/letterspace-materialize/LetterspaceMaterialize.tsx",
+    "durationExport": "LETTERSPACE_MATERIALIZE_DURATION"
+  },
+  {
+    "card": "light-play-moves",
+    "style": "spotlight-sweep",
+    "component": "SpotlightSweepReveal",
+    "source": "demos/effects/light-play-moves/SpotlightSweepReveal.tsx",
+    "durationExport": "SPOTLIGHT_SWEEP_REVEAL_DURATION"
+  },
+  {
+    "card": "light-play-moves",
+    "style": "sheen-sweep",
+    "component": "SheenSweepRetry",
+    "source": "demos/effects/light-play-moves/SheenSweepRetry.tsx",
+    "durationExport": "SHEEN_SWEEP_RETRY_DURATION"
+  },
+  {
+    "card": "line-carry-transition",
+    "style": "line-carry-transition",
+    "component": "LineCarryTransition",
+    "source": "demos/transition/line-carry-transition/LineCarryTransition.tsx",
+    "durationExport": "LINE_CARRY_TRANSITION_DURATION"
+  },
+  {
+    "card": "list-reveal",
+    "style": "list-reveal",
+    "component": "ListReveal",
+    "source": "demos/ui-entrance/list-reveal/ListReveal.tsx",
+    "durationExport": "LIST_REVEAL_DURATION"
+  },
+  {
+    "card": "list-stack-press",
+    "style": "list-stack-press",
+    "component": "ListStackPress",
+    "source": "demos/ui-entrance/list-stack-press/ListStackPress.tsx",
+    "durationExport": "LIST_STACK_PRESS_DURATION"
+  },
+  {
+    "card": "logo-shrink-wordmark-lockup",
+    "style": "logo-shrink-wordmark-lockup",
+    "component": "LogoShrinkWordmarkLockup",
+    "source": "demos/outro/logo-shrink-wordmark-lockup/LogoShrinkWordmarkLockup.tsx",
+    "durationExport": "LOGO_SHRINK_WORDMARK_LOCKUP_DURATION"
+  },
+  {
+    "card": "magician-card-flourish",
+    "style": "magician-card-flourish",
+    "component": "MagicianCardFlourish",
+    "source": "demos/opening/magician-card-flourish/MagicianCardFlourish.tsx",
+    "durationExport": "MAGICIAN_CARD_FLOURISH_DURATION"
+  },
+  {
+    "card": "marker-underline-title",
+    "style": "marker-underline-title",
+    "component": "MarkerUnderlineTitle",
+    "source": "demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx",
+    "durationExport": "MARKER_UNDERLINE_TITLE_DURATION"
+  },
+  {
+    "card": "mosaic-reframe",
+    "style": "mosaic-reframe",
+    "component": "MosaicReframe",
+    "source": "demos/transition/mosaic-reframe/MosaicReframe.tsx",
+    "durationExport": "MOSAIC_REFRAME_DURATION"
+  },
+  {
+    "card": "neon-frame-forerun",
+    "style": "neon-frame-forerun",
+    "component": "NeonFrameForerun",
+    "source": "demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx",
+    "durationExport": "NEON_FRAME_FORERUN_DURATION"
+  },
+  {
+    "card": "neon-frame-orbit-drop",
+    "style": "neon-frame-orbit-drop",
+    "component": "NeonFrameForerunOrbit",
+    "source": "demos/ui-entrance/neon-frame-orbit-drop/NeonFrameForerunOrbit.tsx",
+    "durationExport": "NEON_FRAME_FORERUN_ORBIT_DURATION"
+  },
+  {
+    "card": "neon-triple-marquee",
+    "style": "neon-triple-marquee",
+    "component": "NeonTripleMarquee",
+    "source": "demos/outro/neon-triple-marquee/NeonTripleMarquee.tsx",
+    "durationExport": "NEON_TRIPLE_MARQUEE_DURATION"
+  },
+  {
+    "card": "orbit-ring-title-open",
+    "style": "orbit-ring-title-open",
+    "component": "OrbitRingTitleOpen",
+    "source": "demos/opening/orbit-ring-title-open/OrbitRingTitleOpen.tsx",
+    "durationExport": "ORBIT_RING_TITLE_OPEN_DURATION"
+  },
+  {
+    "card": "outline-word-fill",
+    "style": "outline-word-fill",
+    "component": "OutlineWordFill",
+    "source": "demos/typography/outline-word-fill/OutlineWordFill.tsx",
+    "durationExport": "OUTLINE_WORD_FILL_DURATION"
+  },
+  {
+    "card": "outro-group-photo-launch",
+    "style": "outro-group-photo-launch",
+    "component": "OutroGroupPhotoLaunch",
+    "source": "demos/outro/outro-group-photo-launch/OutroGroupPhotoLaunch.tsx",
+    "durationExport": "OUTRO_GROUP_PHOTO_LAUNCH_DURATION"
+  },
+  {
+    "card": "overhead-camera-moves",
+    "style": "tilt-reveal",
+    "component": "TiltReveal",
+    "source": "demos/camera/overhead-camera-moves/TiltReveal.tsx",
+    "durationExport": "TILT_REVEAL_DURATION"
+  },
+  {
+    "card": "overhead-camera-moves",
+    "style": "overhead-tabletop-drop",
+    "component": "OverheadTabletopDrop",
+    "source": "demos/camera/overhead-camera-moves/OverheadTabletopDrop.tsx",
+    "durationExport": "OVERHEAD_TABLETOP_DROP_DURATION"
+  },
+  {
+    "card": "page-turn-transitions",
+    "style": "barn-door-split",
+    "component": "BarnDoorSplit",
+    "source": "demos/transition/page-turn-transitions/BarnDoorSplit.tsx",
+    "durationExport": "BARN_DOOR_SPLIT_DURATION"
+  },
+  {
+    "card": "page-waterfall-wall",
+    "style": "page-waterfall-wall",
+    "component": "PageWaterfallWall",
+    "source": "demos/ui-entrance/page-waterfall-wall/PageWaterfallWall.tsx",
+    "durationExport": "PAGE_WATERFALL_WALL_DURATION"
+  },
+  {
+    "card": "panel-grid-moves",
+    "style": "comic-panel-split",
+    "component": "ComicPanelSplit",
+    "source": "demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx",
+    "durationExport": "COMIC_PANEL_SPLIT_DURATION"
+  },
+  {
+    "card": "paper-title-card",
+    "style": "paper-title-card",
+    "component": "PaperTitleCard",
+    "source": "demos/typography/paper-title-card/PaperTitleCard.tsx",
+    "durationExport": "PAPER_TITLE_CARD_DURATION"
+  },
+  {
+    "card": "picker-carousel-feature-cycle",
+    "style": "picker-carousel-feature-cycle",
+    "component": "PickerCarouselFeatureCycle",
+    "source": "demos/interaction/picker-carousel-feature-cycle/PickerCarouselFeatureCycle.tsx",
+    "durationExport": "PICKER_CAROUSEL_FEATURE_CYCLE_DURATION"
+  },
+  {
+    "card": "pill-chip-slot-cycle-handled",
+    "style": "pill-chip-slot-cycle-handled",
+    "component": "PillChipSlotCycleHandled",
+    "source": "demos/typography/pill-chip-slot-cycle-handled/PillChipSlotCycleHandled.tsx",
+    "durationExport": "PILL_CHIP_SLOT_CYCLE_HANDLED_DURATION"
+  },
+  {
+    "card": "pill-slot-cycle",
+    "style": "pill-slot-cycle",
+    "component": "PillSlotCycle",
+    "source": "demos/typography/pill-slot-cycle/PillSlotCycle.tsx",
+    "durationExport": "PILL_SLOT_CYCLE_DURATION"
+  },
+  {
+    "card": "print-texture-transitions",
+    "style": "ink-bleed-reveal",
+    "component": "InkBleedReveal",
+    "source": "demos/transition/print-texture-transitions/InkBleedReveal.tsx",
+    "durationExport": "INK_BLEED_REVEAL_DURATION"
+  },
+  {
+    "card": "product-card-progressive-assemble",
+    "style": "product-card-progressive-assemble",
+    "component": "ProductCardProgressiveAssemble",
+    "source": "demos/ui-entrance/product-card-progressive-assemble/ProductCardProgressiveAssemble.tsx",
+    "durationExport": "PRODUCT_CARD_PROGRESSIVE_ASSEMBLE_DURATION"
+  },
+  {
+    "card": "quad-split-parallel-scenes",
+    "style": "quad-split-parallel-scenes",
+    "component": "QuadSplitParallelScenes",
+    "source": "demos/rhythm/quad-split-parallel-scenes/QuadSplitParallelScenes.tsx",
+    "durationExport": "QUAD_SPLIT_PARALLEL_SCENES_DURATION"
+  },
+  {
+    "card": "radial-ripple-phone-chips",
+    "style": "radial-ripple-phone-chips",
+    "component": "RadialRipplePhoneChips",
+    "source": "demos/effects/radial-ripple-phone-chips/RadialRipplePhoneChips.tsx",
+    "durationExport": "RADIAL_RIPPLE_PHONE_CHIPS_DURATION"
+  },
+  {
+    "card": "radial-wave",
+    "style": "radial-wave",
+    "component": "RadialWave",
+    "source": "demos/ui-entrance/radial-wave/RadialWave.tsx",
+    "durationExport": "RADIAL_WAVE_DURATION"
+  },
+  {
+    "card": "research-card-stack-scroll",
+    "style": "research-card-stack-scroll",
+    "component": "ResearchCardStackScroll",
+    "source": "demos/ui-entrance/research-card-stack-scroll/ResearchCardStackScroll.tsx",
+    "durationExport": "RESEARCH_CARD_STACK_SCROLL_DURATION"
+  },
+  {
+    "card": "rhythm-interrupt-moves",
+    "style": "jump-cut-punch-in",
+    "component": "JumpCutPunchIn",
+    "source": "demos/rhythm/rhythm-interrupt-moves/JumpCutPunchIn.tsx",
+    "durationExport": "JUMP_CUT_PUNCH_IN_DURATION"
+  },
+  {
+    "card": "riso-print-hits",
+    "style": "misregistration-hit",
+    "component": "RisoMisregistrationHit",
+    "source": "demos/effects/riso-print-hits/RisoMisregistrationHit.tsx",
+    "durationExport": "RISO_MISREGISTRATION_HIT_DURATION"
+  },
+  {
+    "card": "row-embed",
+    "style": "row-embed",
+    "component": "RowEmbed",
+    "source": "demos/ui-entrance/row-embed/RowEmbed.tsx",
+    "durationExport": "ROW_EMBED_DURATION"
+  },
+  {
+    "card": "sakuga-timing-shift",
+    "style": "sakuga-timing-shift",
+    "component": "SakugaTimingShift",
+    "source": "demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx",
+    "durationExport": "SAKUGA_TIMING_SHIFT_DURATION"
+  },
+  {
+    "card": "scan-bracket-sweep",
+    "style": "scan-bracket-sweep",
+    "component": "ScanBracketSweep",
+    "source": "demos/effects/scan-bracket-sweep/ScanBracketSweep.tsx",
+    "durationExport": "SCAN_BRACKET_SWEEP_DURATION"
+  },
+  {
+    "card": "scanline-annotate-focus",
+    "style": "scanline-annotate-focus",
+    "component": "ScanlineAnnotateFocus",
+    "source": "demos/effects/scanline-annotate-focus/ScanlineAnnotateFocus.tsx",
+    "durationExport": "SCANLINE_ANNOTATE_FOCUS_DURATION"
+  },
+  {
+    "card": "scanline-assemble-flyin",
+    "style": "scanline-assemble-flyin",
+    "component": "ScanlineAssembleFlyin",
+    "source": "demos/effects/scanline-assemble-flyin/ScanlineAssembleFlyin.tsx",
+    "durationExport": "SCANLINE_ASSEMBLE_FLYIN_DURATION"
+  },
+  {
+    "card": "scroll-brake-moves",
+    "style": "changelog-scroll-brake",
+    "component": "ChangelogScrollBrake",
+    "source": "demos/data/scroll-brake-moves/ChangelogScrollBrake.tsx",
+    "durationExport": "CHANGELOG_SCROLL_BRAKE_DURATION"
+  },
+  {
+    "card": "scroll-brake-moves",
+    "style": "brake-reticle-lock",
+    "component": "BrakeReticleLock",
+    "source": "demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+    "durationExport": "BRAKE_RETICLE_LOCK_DURATION"
+  },
+  {
+    "card": "segmented-thumb-hero",
+    "style": "segmented-thumb-hero",
+    "component": "SegmentedThumbHero",
+    "source": "demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+    "durationExport": "SEGMENTED_THUMB_HERO_DURATION"
+  },
+  {
+    "card": "shot-transitions",
+    "style": "flash-cut",
+    "component": "FlashCut",
+    "source": "assets/lib/FlashCut.tsx",
+    "durationExport": null
+  },
+  {
+    "card": "shot-transitions",
+    "style": "whip-pan",
+    "component": "WhipBrakeReal",
+    "source": "demos/transition/shot-transitions/WhipBrakeReal.tsx",
+    "durationExport": "WHIPBRAKE_DUR"
+  },
+  {
+    "card": "shot-transitions",
+    "style": "mask-wipe",
+    "component": "PortalWipeV2",
+    "source": "demos/transition/shot-transitions/PortalWipeV2.tsx",
+    "durationExport": "PORTAL_WIPE_V2_DURATION"
+  },
+  {
+    "card": "slam-entrance-moves",
+    "style": "kanada-perspective-snap",
+    "component": "KanadaPerspectiveSnap",
+    "source": "demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+    "durationExport": "KANADA_PERSPECTIVE_SNAP_DURATION"
+  },
+  {
+    "card": "slam-entrance-moves",
+    "style": "score-slam",
+    "component": "ScoreSlam",
+    "source": "demos/effects/slam-entrance-moves/ScoreSlam.tsx",
+    "durationExport": "SCORE_SLAM_DURATION"
+  },
+  {
+    "card": "slam-entrance-moves",
+    "style": "impact-burst-kit",
+    "component": "ImpactBurstKit",
+    "source": "demos/effects/slam-entrance-moves/ImpactBurstKit.tsx",
+    "durationExport": "IMPACT_BURST_KIT_DURATION"
+  },
+  {
+    "card": "space-camera-moves",
+    "style": "exploded-view",
+    "component": "ExplodedView",
+    "source": "demos/camera/space-camera-moves/ExplodedView.tsx",
+    "durationExport": "EXPLODED_VIEW_DURATION"
+  },
+  {
+    "card": "space-camera-moves",
+    "style": "drone-dive-landing",
+    "component": "DroneDiveLanding",
+    "source": "demos/camera/space-camera-moves/DroneDiveLanding.tsx",
+    "durationExport": "DRONE_DIVE_LANDING_DURATION"
+  },
+  {
+    "card": "speed-ramp-freeze",
+    "style": "freeze-annotate",
+    "component": "FreezeAnnotateReal",
+    "source": "demos/rhythm/speed-ramp-freeze/FreezeAnnotateReal.tsx",
+    "durationExport": "FREEZEANNOTATE_DUR"
+  },
+  {
+    "card": "spotlight-hero-card",
+    "style": "spotlight-hero-card",
+    "component": "SpotlightHeroCard",
+    "source": "demos/opening/spotlight-hero-card/SpotlightHeroCard.tsx",
+    "durationExport": "SPOTLIGHT_HERO_CARD_DURATION"
+  },
+  {
+    "card": "spotlight-sweep-moves",
+    "style": "glow-wake-sleep-panel",
+    "component": "GlowWakeSleepPanel",
+    "source": "demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx",
+    "durationExport": "GLOW_WAKE_SLEEP_PANEL_DURATION"
+  },
+  {
+    "card": "spotlight-sweep-moves",
+    "style": "slide-spotlight-pan",
+    "component": "SlideSpotlightPan",
+    "source": "demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx",
+    "durationExport": "SLIDE_SPOTLIGHT_PAN_DURATION"
+  },
+  {
+    "card": "spotlight-sweep-moves",
+    "style": "corner-spotlight-reveal",
+    "component": "CornerSpotlightReveal",
+    "source": "demos/effects/spotlight-sweep-moves/CornerSpotlightReveal.tsx",
+    "durationExport": "CORNER_SPOTLIGHT_REVEAL_DURATION"
+  },
+  {
+    "card": "steep-tilt-glide",
+    "style": "steep-tilt-glide",
+    "component": "SteepTiltGlide",
+    "source": "demos/camera/steep-tilt-glide/SteepTiltGlide.tsx",
+    "durationExport": "STEEP_TILT_GLIDE_DURATION"
+  },
+  {
+    "card": "stroke-segment-build",
+    "style": "stroke-segment-build",
+    "component": "StrokeSegmentBuild",
+    "source": "demos/opening/stroke-segment-build/StrokeSegmentBuild.tsx",
+    "durationExport": "STROKE_SEGMENT_BUILD_DURATION"
+  },
+  {
+    "card": "tear-streak-transitions",
+    "style": "glitch-displace",
+    "component": "GlitchDisplace",
+    "source": "demos/transition/tear-streak-transitions/GlitchDisplace.tsx",
+    "durationExport": "GLITCH_DISPLACE_DURATION"
+  },
+  {
+    "card": "tension-camera-moves",
+    "style": "bullet-time-freeze-orbit",
+    "component": "BulletTimeFreezeOrbit",
+    "source": "demos/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx",
+    "durationExport": "BULLET_TIME_FREEZE_ORBIT_DURATION"
+  },
+  {
+    "card": "tension-camera-moves",
+    "style": "pull-back-isolation",
+    "component": "PullBackIsolation",
+    "source": "demos/camera/tension-camera-moves/PullBackIsolation.tsx",
+    "durationExport": "PULL_BACK_ISOLATION_DURATION"
+  },
+  {
+    "card": "terminal-3d",
+    "style": "terminal-3d",
+    "component": "Terminal3D",
+    "source": "demos/camera/terminal-3d/Terminal3D.tsx",
+    "durationExport": "TERMINAL_3D_DURATION"
+  },
+  {
+    "card": "text-as-mask",
+    "style": "text-as-mask",
+    "component": "TextAsMask",
+    "source": "demos/opening/text-as-mask/TextAsMask.tsx",
+    "durationExport": "TEXT_AS_MASK_DURATION"
+  },
+  {
+    "card": "text-column-converge",
+    "style": "text-column-converge",
+    "component": "TextColumnConverge",
+    "source": "demos/typography/text-column-converge/TextColumnConverge.tsx",
+    "durationExport": "TEXT_COLUMN_CONVERGE_DURATION"
+  },
+  {
+    "card": "theme-switch-moves",
+    "style": "theme-sweep-toggle",
+    "component": "ThemeSweepToggle",
+    "source": "demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx",
+    "durationExport": "THEME_SWEEP_TOGGLE_DURATION"
+  },
+  {
+    "card": "theme-switch-moves",
+    "style": "palette-theme-ripple",
+    "component": "PaletteThemeRipple",
+    "source": "demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx",
+    "durationExport": "PALETTE_THEME_RIPPLE_DURATION"
+  },
+  {
+    "card": "timeline-travel",
+    "style": "timeline-travel",
+    "component": "TimelineTravel",
+    "source": "demos/data/timeline-travel/TimelineTravel.tsx",
+    "durationExport": "TIMELINE_TRAVEL_DURATION"
+  },
+  {
+    "card": "title-demote-to-label",
+    "style": "title-demote-to-label",
+    "component": "TitleDemoteToLabel",
+    "source": "demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx",
+    "durationExport": "TITLE_DEMOTE_TO_LABEL_DURATION"
+  },
+  {
+    "card": "trailer-grammar-moves",
+    "style": "trailer-bumper",
+    "component": "TrailerBumper",
+    "source": "demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx",
+    "durationExport": "TRAILER_BUMPER_DURATION"
+  },
+  {
+    "card": "transition-hidden-cut",
+    "style": "invisible-cut",
+    "component": "InvisibleCut",
+    "source": "demos/transition/transition-hidden-cut/InvisibleCut.tsx",
+    "durationExport": "INVISIBLE_CUT_DURATION"
+  },
+  {
+    "card": "transition-hidden-cut",
+    "style": "versus-slam",
+    "component": "VersusSlam",
+    "source": "demos/transition/transition-hidden-cut/VersusSlam.tsx",
+    "durationExport": "VERSUS_SLAM_DURATION"
+  },
+  {
+    "card": "transition-hidden-cut",
+    "style": "light-leak-burn",
+    "component": "LightLeakBurn",
+    "source": "demos/transition/transition-hidden-cut/LightLeakBurn.tsx",
+    "durationExport": "LIGHT_LEAK_BURN_DURATION"
+  },
+  {
+    "card": "transition-travel",
+    "style": "letterform-zoom",
+    "component": "LetterformZoom",
+    "source": "demos/transition/transition-travel/LetterformZoom.tsx",
+    "durationExport": "LETTERFORM_ZOOM_DURATION"
+  },
+  {
+    "card": "type-and-filter",
+    "style": "type-and-filter",
+    "component": "TypeAndFilter",
+    "source": "demos/interaction/type-and-filter/TypeAndFilter.tsx",
+    "durationExport": "TYPE_AND_FILTER_DURATION"
+  },
+  {
+    "card": "type-assembly-moves",
+    "style": "split-text-stagger",
+    "component": "SplitTextStagger",
+    "source": "demos/typography/type-assembly-moves/SplitTextStagger.tsx",
+    "durationExport": "SPLIT_TEXT_STAGGER_DURATION"
+  },
+  {
+    "card": "type-assembly-moves",
+    "style": "drift-assembly",
+    "component": "LetterformDriftAssembly",
+    "source": "demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx",
+    "durationExport": "LETTERFORM_DRIFT_ASSEMBLY_DURATION"
+  },
+  {
+    "card": "type-assembly-moves",
+    "style": "text-on-path",
+    "component": "TextOnPath",
+    "source": "demos/typography/type-assembly-moves/TextOnPath.tsx",
+    "durationExport": "TEXT_ON_PATH_DURATION"
+  },
+  {
+    "card": "type-entrance-moves",
+    "style": "letter-drop-physics",
+    "component": "LetterDropPhysics",
+    "source": "demos/typography/type-entrance-moves/LetterDropPhysics.tsx",
+    "durationExport": "LETTER_DROP_PHYSICS_DURATION"
+  },
+  {
+    "card": "type-rhythm-sync",
+    "style": "font-weight-pump",
+    "component": "FontWeightPump",
+    "source": "demos/typography/type-rhythm-sync/FontWeightPump.tsx",
+    "durationExport": "FONT_WEIGHT_PUMP_DURATION"
+  },
+  {
+    "card": "type-rhythm-sync",
+    "style": "karaoke-fill-sync",
+    "component": "KaraokeFillSync",
+    "source": "demos/typography/type-rhythm-sync/KaraokeFillSync.tsx",
+    "durationExport": "KARAOKE_FILL_SYNC_DURATION"
+  },
+  {
+    "card": "typewriter-moves",
+    "style": "error-retype",
+    "component": "TypewriterErrorRetype",
+    "source": "demos/typography/typewriter-moves/TypewriterErrorRetype.tsx",
+    "durationExport": "TYPEWRITER_ERROR_RETYPE_DURATION"
+  },
+  {
+    "card": "ui-strip-away-outro",
+    "style": "ui-strip-away-outro",
+    "component": "UiStripAwayOutro",
+    "source": "demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx",
+    "durationExport": "UI_STRIP_AWAY_OUTRO_DURATION"
+  },
+  {
+    "card": "ui-to-brand-morph",
+    "style": "icon-flip-bloom",
+    "component": "IconFlipBloomLogo",
+    "source": "demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+    "durationExport": "ICON_FLIP_BLOOM_LOGO_DURATION"
+  },
+  {
+    "card": "ui-to-brand-morph",
+    "style": "input-morph-assemble",
+    "component": "InputMorphsIntoLogo",
+    "source": "demos/outro/ui-to-brand-morph/InputMorphsIntoLogo.tsx",
+    "durationExport": "INPUT_MORPHS_INTO_LOGO_DURATION"
+  },
+  {
+    "card": "value-stagger-gradient",
+    "style": "value-stagger-gradient",
+    "component": "ValueStaggerGradient",
+    "source": "demos/ui-entrance/value-stagger-gradient/ValueStaggerGradient.tsx",
+    "durationExport": "VALUE_STAGGER_GRADIENT_DURATION"
+  },
+  {
+    "card": "vertical-word-roll-blur-cycle",
+    "style": "vertical-word-roll-blur-cycle",
+    "component": "VerticalWordRollBlurCycle",
+    "source": "demos/typography/vertical-word-roll-blur-cycle/VerticalWordRollBlurCycle.tsx",
+    "durationExport": "VERTICAL_WORD_ROLL_BLUR_CYCLE_DURATION"
+  },
+  {
+    "card": "voice-waveform-live",
+    "style": "voice-waveform-live",
+    "component": "VoiceWaveformLive",
+    "source": "demos/interaction/voice-waveform-live/VoiceWaveformLive.tsx",
+    "durationExport": "VOICE_WAVEFORM_LIVE_DURATION"
+  },
+  {
+    "card": "wall-reveal-moves",
+    "style": "bento-light-up",
+    "component": "BentoLightUp",
+    "source": "demos/ui-entrance/wall-reveal-moves/BentoLightUp.tsx",
+    "durationExport": "BENTO_LIGHT_UP_DURATION"
+  },
+  {
+    "card": "wall-reveal-moves",
+    "style": "wireframe-draw-on",
+    "component": "WireframeDrawOn",
+    "source": "demos/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx",
+    "durationExport": "WIREFRAME_DRAW_ON_DURATION"
+  },
+  {
+    "card": "white-flash-logo-simplify-cut",
+    "style": "white-flash-logo-simplify-cut",
+    "component": "WhiteFlashLogoSimplifyCut",
+    "source": "demos/transition/white-flash-logo-simplify-cut/WhiteFlashLogoSimplifyCut.tsx",
+    "durationExport": "WHITE_FLASH_LOGO_SIMPLIFY_CUT_DURATION"
+  },
+  {
+    "card": "wipe-transitions",
+    "style": "blinds-slice",
+    "component": "BlindsSlice",
+    "source": "demos/transition/wipe-transitions/BlindsSlice.tsx",
+    "durationExport": "BLINDS_SLICE_DURATION"
+  },
+  {
+    "card": "word-relay-filmstrip",
+    "style": "word-relay-filmstrip",
+    "component": "WordRelayFilmstrip",
+    "source": "demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx",
+    "durationExport": "WORD_RELAY_FILMSTRIP_DURATION"
+  },
+  {
+    "card": "word-relay-geometry",
+    "style": "word-relay-geometry",
+    "component": "WordRelayGeometry",
+    "source": "demos/typography/word-relay-geometry/WordRelayGeometry.tsx",
+    "durationExport": "WORD_RELAY_GEOMETRY_DURATION"
+  }
+]

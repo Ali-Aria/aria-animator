@@ -97,8 +97,7 @@ npx --no-install remotion render src/continuity-index.tsx ContinuousTransfer30 o
 npx --no-install remotion render src/continuity-index.tsx CurvedAssembly60 out/curved-assembly.mp4 --scale=0.5 --codec=h264 --crf=26 --concurrency=2
 ```
 
-运行环境按 [项目依赖](shared-dependencies.md) 准备，测试需要 Node.js 22.18.0 或以上版本，推荐 Node.js 24。
+示例以 Node.js 24.19.0 验证，测试需要原生 TypeScript 类型移除支持。
 两个无配音场景分别验证连续传送和曲线装配，使用 30 fps 和 60 fps。
-在当前项目的 `qc/` 保存本机验证结果，历史机器的验证报告不随分发版提供。
-示例数量、时间、布局和调色不构成制作要求；正式配音遵循 [豆包配音](doubao-tts.md)。
+示例数量、时间、布局和调色不构成制作要求。
 复用机制的跨帧率、跳帧、移动帧和结尾检查统一见制作检查文档。

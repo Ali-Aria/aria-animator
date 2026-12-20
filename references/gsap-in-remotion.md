@@ -16,10 +16,10 @@ Check the installed adapter's types/source and the authoritative documentation b
 - [useGsapTimeline API and restrictions](https://www.remotion.dev/docs/gsap/use-gsap-timeline)
 
 `@remotion/gsap` starts at Remotion 4.0.517. Match its exact version to the project's other Remotion
-packages and use the declared compatible `gsap` peer. Read the current project's manifest, lock and
-installed versions instead of copying a version number from a web example. Follow
-[project dependency setup](shared-dependencies.md); do not install from a junction-linked project.
-Resolve missing packages in the current project's independent dependency tree before using this route.
+packages and use the declared compatible `gsap` peer. Read the shared manifest, lock and installed
+versions instead of copying a version number from a web example. Shared projects follow
+shared-dependencies.md; do not install from a junction-linked project. A missing runtime follows
+the existing dependency-maintenance authorization process, not a silent engine substitution.
 
 ## Clock, targets and property ownership
 
@@ -140,6 +140,7 @@ stretching, property conflicts, resets across sentences, stale actors and decora
 technical evidence separately from visual judgments, including playback limits. Treat the
 current production pilot as a case study; only promote a reusable mechanism after two distinct fixtures.
 
-For a new direction, follow production-and-qc.md: prefer a representative approximately 30-second
-low-resolution passage using the approved narration and subtitle timing, with user-specified ranges
-taking priority. Visual experiments do not regenerate speech; mute unrelated source-media sound.
+For a new visual approach, follow [production-and-qc.md](production-and-qc.md): first validate the
+key change, its response and readable result in a short passage, then expand the continuous review
+when needed. Use approved narration and subtitle timing; user-specified ranges take priority.
+Visual experiments do not regenerate speech; mute unrelated source-media sound.

@@ -1,0 +1,34 @@
+{
+  "repository": "https://github.com/adobe-fonts/source-han-sans",
+  "release": "2.005",
+  "releaseUrl": "https://github.com/adobe-fonts/source-han-sans",
+  "license": "SIL Open Font License 1.1",
+  "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/release/LICENSE.txt",
+  "licenseSha256": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+  "fonts": [
+    {
+      "file": "SourceHanSansSC-Regular.otf",
+      "style": "Regular",
+      "weight": 400,
+      "variable": false,
+      "bytes": 16529832,
+      "sha256": "f1d8611151880c6c336aabeac4640ef434fa13cbfbf1ffe82d0a71b2a5637256",
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/release/OTF/SimplifiedChinese/SourceHanSansSC-Regular.otf",
+      "family": "Source Han Sans SC",
+      "subfamily": "Regular",
+      "version": "Version 2.005;addfeatures 5.0.0b21"
+    },
+    {
+      "file": "SourceHanSansSC-Bold.otf",
+      "style": "Bold",
+      "weight": 700,
+      "variable": false,
+      "bytes": 16963428,
+      "sha256": "df2b90f5bcc6d01dfc964cec5f6d535d6b6aebd26ed7fd79a9c1b3f2112fcb6b",
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/release/OTF/SimplifiedChinese/SourceHanSansSC-Bold.otf",
+      "family": "Source Han Sans SC",
+      "subfamily": "Bold",
+      "version": "Version 2.005;addfeatures 5.0.0b21"
+    }
+  ]
+}

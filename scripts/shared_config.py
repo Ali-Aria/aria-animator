@@ -15,9 +15,14 @@ VOICE_URL = "https://www.volcengine.com/docs/6561/1257544"
 
 
 def locations_path():
+    v2 = Path.home() / ".aria-animator-v2" / "locations.json"
+    if v2.exists():
+        return v2
     current = Path.home() / ".aria-animator" / "locations.json"
     legacy = Path.home() / ".motion-explainer-studio" / "locations.json"
-    return legacy if not current.exists() and legacy.exists() else current
+    if current.exists():
+        return current
+    return legacy if legacy.exists() else v2
 
 
 def shared_override():
@@ -39,7 +44,7 @@ def workspace_root():
 
 
 def save_workspace(root):
-    path = locations_path()
+    path = Path.home() / ".aria-animator-v2" / "locations.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     # Write only a directory pointer here; credentials stay in the chosen shared library.
     with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent,
@@ -131,7 +136,7 @@ def public_status(root):
         "skill_path": str(SKILL_ROOT), "shared_library_path": str(root),
         "workspace_root": str(workspace) if workspace and root == (workspace / "_shared").resolve() else None,
         "locations_config_path": str(locations_path()),
-        "tts_config_path": str(config_path(root)), "font_path": str(root / "fonts/LxgwWenKai"),
+        "tts_config_path": str(config_path(root)), "font_path": str(root / "fonts/source-han-sans"),
         "model": MODEL, "voice_id_configured": bool(data["voice_id"]),
         "api_key_configured": bool(data["api_key"]),
         "tts_fields_complete": bool(data["voice_id"] and data["api_key"]),

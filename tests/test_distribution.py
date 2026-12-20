@@ -94,7 +94,7 @@ class DistributionTests(unittest.TestCase):
             self.assertEqual(config.shared_root(root), root.resolve())
 
     def test_first_setup_requires_directory_choice_before_writing(self):
-        with patch.object(sys, "argv", ["setup.py", "--install-fonts"]), patch.object(setup, "download") as download:
+        with patch.object(sys, "argv", ["setup.py", "--install-fonts"]), patch.object(setup, "install_fonts") as download:
             with self.assertRaisesRegex(ValueError, "选择成品保存目录"):
                 setup.main()
             download.assert_not_called()
@@ -126,8 +126,9 @@ class DistributionTests(unittest.TestCase):
         current.parent.mkdir(parents=True)
         chosen = (workspace / "new choice").resolve()
         current.write_text(json.dumps({"workspace_root": str(chosen)}), encoding="utf-8")
-        self.assertEqual(config.locations_path(), current)
-        self.assertEqual(config.shared_root(), chosen / "_shared")
+        self.assertEqual(config.locations_path(), Path.home() / ".aria-animator-v2/locations.json")
+        self.assertEqual(config.shared_root(), root)
+        self.assertEqual(json.loads(legacy.read_text(encoding="utf-8"))["workspace_root"], str(workspace))
 
     def test_setup_remembers_choice_without_creating_video_projects(self):
         workspace = Path(self.temp.name) / "video output"
@@ -254,18 +255,27 @@ class DistributionTests(unittest.TestCase):
                 tts.main()
             opener.assert_not_called()
 
-    def test_font_download_hash_and_idempotence(self):
-        payload = b"fake-font-for-offline-test"
-        files = {"test.ttf": hashlib.sha256(payload).hexdigest()}
-        with patch.object(setup, "FONT_FILES", files), patch.object(setup, "download", side_effect=[payload, b"SIL OPEN FONT LICENSE test"]) as download:
-            folder = setup.install_fonts(self.root)
-            self.assertEqual(download.call_count, 2)
+    def test_bundled_fonts_and_idempotence(self):
+        folder = setup.install_fonts(self.root)
+        setup.install_fonts(self.root)
+        project = self.root / "project"
+        setup.copy_fonts_to_project(self.root, project)
+        self.assertTrue((project / "src/SourceHanFont.tsx").is_file())
+        font = folder / "SourceHanSansSC-Bold.otf"
+        font.write_bytes(b"changed-user-file")
+        with self.assertRaisesRegex(ValueError, "校验不符"):
             setup.install_fonts(self.root)
-            self.assertEqual(download.call_count, 2)
-            (folder / "test.ttf").write_bytes(b"changed-user-file")
-            with self.assertRaisesRegex(ValueError, "校验不符"):
-                setup.install_fonts(self.root)
-            self.assertEqual((folder / "test.ttf").read_bytes(), b"changed-user-file")
+        self.assertEqual(font.read_bytes(), b"changed-user-file")
+
+    def test_v2_choice_preserves_v1(self):
+        v1 = Path.home() / ".aria-animator/locations.json"
+        v1.parent.mkdir(parents=True, exist_ok=True)
+        before = json.dumps({"workspace_root": str(self.root)})
+        v1.write_text(before, encoding="utf-8")
+        self.assertEqual(config.workspace_root(), self.root.resolve())
+        config.save_workspace(self.root / "new")
+        self.assertEqual(config.workspace_root(), (self.root / "new").resolve())
+        self.assertEqual(v1.read_text(encoding="utf-8"), before)
 
 
 if __name__ == "__main__":

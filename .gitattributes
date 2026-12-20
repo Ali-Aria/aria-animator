@@ -1,0 +1,6 @@
+# Preserve checksummed vendored bytes across Windows and Unix checkouts.
+/assets/video-shotcraft/** -text whitespace=cr-at-eol
+/assets/fonts/** -text whitespace=cr-at-eol
+# Two upstream sources include a terminal blank line in the pinned snapshot.
+/assets/video-shotcraft/demos/ui-entrance/cloner-depth-echo/ClonerDepthEcho.tsx whitespace=cr-at-eol,-blank-at-eof
+/assets/video-shotcraft/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx whitespace=cr-at-eol,-blank-at-eof

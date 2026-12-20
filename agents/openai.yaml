@@ -1,4 +1,4 @@
 interface:
-  display_name: "阿梨动画机"
-  short_description: "内置口播写作与首次配置引导，使用豆包配音、霞鹜文楷和 Remotion 制作动态讲解"
-  default_prompt: "使用 $aria-animator，根据我提供的主题或材料帮我做个视频。"
+  display_name: "阿梨动画机 2.0"
+  short_description: "豆包配音、风格帧选样、动画编排、自动音效和双引擎导出"
+  default_prompt: "使用 $aria-animator-v2，根据我提供的主题或材料帮我做个视频。"
